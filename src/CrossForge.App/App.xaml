@@ -1,0 +1,22 @@
+<Application x:Class="CrossForge.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:helpers="clr-namespace:CrossForge.App.Helpers">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Themes/Tokens.xaml" />
+                <ResourceDictionary Source="Themes/Icons.xaml" />
+                <ResourceDictionary Source="Themes/Controls.xaml" />
+            </ResourceDictionary.MergedDictionaries>
+            <helpers:BoolToVisibilityConverter x:Key="BoolToVis" />
+            <helpers:BoolToVisibilityConverter x:Key="InverseBoolToVis" Invert="True" />
+            <helpers:InverseBoolConverter x:Key="InverseBool" />
+            <helpers:NullOrEmptyToVisibilityConverter x:Key="NotNullToVis" />
+            <helpers:NullOrEmptyToVisibilityConverter x:Key="NullToVis" Invert="True" />
+            <helpers:EnumEqualsConverter x:Key="EnumEquals" />
+            <helpers:EnumToVisibilityConverter x:Key="EnumToVis" />
+            <helpers:PercentConverter x:Key="PercentFmt" />
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>

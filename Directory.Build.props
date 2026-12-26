@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Version>1.2.0</Version>
+    <AssemblyVersion>1.2.0.0</AssemblyVersion>
+    <FileVersion>1.2.0.0</FileVersion>
+    <Company>CrossForge</Company>
+    <Product>CrossForge</Product>
+    <Copyright>Copyright (c) 2026 CrossForge</Copyright>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\CrossForge.Core\CrossForge.Core.csproj" />
+    <ProjectReference Include="..\..\src\CrossForge.CodeParser\CrossForge.CodeParser.csproj" />
+    <ProjectReference Include="..\..\src\CrossForge.CrosshairEngine\CrossForge.CrosshairEngine.csproj" />
+    <ProjectReference Include="..\..\src\CrossForge.Overlay\CrossForge.Overlay.csproj" />
+    <ProjectReference Include="..\..\src\CrossForge.GameDetection\CrossForge.GameDetection.csproj" />
+    <ProjectReference Include="..\..\src\CrossForge.ProfileManager\CrossForge.ProfileManager.csproj" />
+    <ProjectReference Include="..\..\src\CrossForge.Infrastructure\CrossForge.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\CrossForge.App\CrossForge.App.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="11.0.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.12.0" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.1">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+</Project>

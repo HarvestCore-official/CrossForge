@@ -1,0 +1,53 @@
+<Window x:Class="CrossForge.OverlayTestHost.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="CrossForge Simulated Game Test Host (Borderless / Windowed)"
+        Width="960"
+        Height="620"
+        WindowStartupLocation="CenterScreen"
+        Background="#11151B"
+        Foreground="#F2F4F8">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="48" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="36" />
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="#171C24" BorderBrush="#29313D" BorderThickness="0,0,0,1" Padding="14,0">
+            <Grid>
+                <TextBlock Text="Simulated Game Viewport — ใช้ทดสอบ Overlay Click-Through / TopMost / Window Tracking / Per-Game Profile"
+                           VerticalAlignment="Center" FontWeight="SemiBold" FontSize="13" />
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                    <Button x:Name="BorderlessToggleBtn" Content="Toggle Borderless Fullscreen" Click="OnToggleBorderlessClick" Padding="12,5" Margin="0,0,8,0" />
+                    <Button Content="Reset Hits" Click="OnResetHitsClick" Padding="10,5" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Center Click Target to prove Overlay Click-Through -->
+        <Grid Grid.Row="1" Background="#0D1015">
+            <Ellipse Width="180" Height="180" Stroke="#2A3342" StrokeThickness="1.5" HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="False" />
+            <Ellipse Width="80" Height="80" Stroke="#3C495E" StrokeThickness="1.5" HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="False" />
+            <Button x:Name="CenterTargetButton"
+                    Width="44" Height="44"
+                    HorizontalAlignment="Center" VerticalAlignment="Center"
+                    Background="#1D2530" Foreground="#F2F4F8" BorderBrush="#4C5B73" BorderThickness="1"
+                    Click="OnTargetHitClick"
+                    Content="HIT" />
+            <TextBlock x:Name="TargetHitsText"
+                       Text="Center Target Hits: 0 (คลิกตรงกลางจอเพื่อทดสอบว่า Overlay ทะลุการคลิกได้จริง)"
+                       HorizontalAlignment="Center" VerticalAlignment="Bottom"
+                       Margin="0,0,0,28" FontFamily="Consolas" FontSize="13" Foreground="#A8B2C1" />
+        </Grid>
+
+        <Border Grid.Row="2" Background="#171C24" BorderBrush="#29313D" BorderThickness="0,1,0,0" Padding="14,0">
+            <TextBlock x:Name="WindowMetricsText"
+                       Text="Bounds: -"
+                       VerticalAlignment="Center"
+                       FontFamily="Consolas"
+                       FontSize="12"
+                       Foreground="#A8B2C1" />
+        </Border>
+    </Grid>
+</Window>
